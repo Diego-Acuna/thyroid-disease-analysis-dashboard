@@ -1,0 +1,5 @@
+# Clinical Analysis and Interactive Dashboard for Thyroid Disease Data
+
+Co-développement d'un tableau de bord (dashboard) interactif et d'un rapport statistique en R pour l'analyse approfondie des données sur les maladies de la thyroïde. Le projet se concentre sur l'application de techniques avancées de data science pour transformer des données cliniques brutes en informations exploitables pour le diagnostic médical.
+
+Implémentation de pipelines de prétraitement des données incluant le nettoyage, la gestion des valeurs aberrantes et l'imputation des données manquantes via l'algorithme des k plus proches voisins (KNN). Application de l'Analyse en Composantes Principales (PCA) et de méthodes de sélection de caractéristiques (Boruta, XGBoost) pour la réduction de la dimensionnalité, permettant d'optimiser la modélisation prédictive. La conception du dashboard interactif facilite la visualisation intuitive des corrélations cliniques, offrant aux professionnels de santé un outil d'aide à la décision pour détecter des tendances et optimiser les stratégies thérapeutiques.
